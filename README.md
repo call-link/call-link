@@ -52,7 +52,7 @@ create, and innovate.
 
 </p>
  <p align="center">
-  <img src="./assets/logo-psd.png" width="500" heigth="500" alt="icon" />
+  <img src="./assets/logo-psd.png" width="250" heigth="250" alt="icon" />
 </p>
 
 ---
