@@ -32,10 +32,7 @@ create, and innovate.
   <img src="./assets/icon/social.png" width="50" heigth="50" alt="icon" />
   <img src="./assets/icon/apple.png" width="50" heigth="50" alt="icon" />
   <img src="./assets/icon/programing.png" width="50" heigth="50" alt="icon" />
-</p>
- <p align="center">
-  <img src="./assets/6d770fdd884e8170282556cac7c29704.gif" width="50" heigth="50" alt="icon" />
-</p>
+
 #### **Backend Development**
 - PHP (Laravel)  
 - C# (.NET)  
@@ -53,7 +50,10 @@ create, and innovate.
 - JavaScript  
 - Html / Css
 
-<img src="./assets/snake.svg" width="100%" alt="icon" />
+</p>
+ <p align="center">
+  <img src="./assets/6d770fdd884e8170282556cac7c29704.gif" width="100" heigth="100" alt="icon" />
+</p>
 
 ---
 ###  Vision  
