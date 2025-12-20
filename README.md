@@ -52,9 +52,13 @@ create, and innovate.
 
 </p>
  <p align="center">
-  <img src="./assets/logo-psd.png" width="250" heigth="250" alt="icon" />
-</p>
+  <img src="./assets/Marco Aurélio filosofo estoico.jpeg" width="250" heigth="250" alt="icon" />
 
+</p>
+ <p align="center">
+  <img src="./assets/Estátua estilosa.jpeg" width="250" heigth="250" alt="icon" />
+  
+</p>
 ---
 ###  Vision  
 To build software that empowers developers, inspires creativity,  
