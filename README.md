@@ -1,7 +1,7 @@
 <h1 align="center"> Hadi Mohammadi </h1>
 
 <p align="center">
-  <strong>Backend Developer • Security Enthusiast • Bug Hunter</strong>
+  <strong>Backend Developer (C# / .NET) • Quality-Driven Engineering: Testing & CI/CD • Automation n8n</strong>
 </p>
 
 <p align="center">
@@ -9,12 +9,15 @@
 </p>
 
 ### About Me ...
-I’m a backend engineer who blends creativity with technology to build meaningful, secure,  
-and scalable systems. My main stack revolves around **Laravel** and **.NET**, supported  
-by a strong foundation in networking, cybersecurity, and modern web practices.
-
-I see coding as a craft — a way to design something timeless that helps others build,  
-create, and innovate.
+I'm a backend developer working with C# and .NET, with a background in QA and hands-on DevOps experience. That combination shapes how I build: I care about whether software works, keeps working, and ships safely.
+I'm the kind of person who gets lost in the code for hours without noticing time pass, and that obsession is what pushed me to go deeper than "it works on my machine": automated testing, CI/CD pipelines, and clean, maintainable design.
+In an era where AI writes a growing share of our code, I believe the real value is in knowing what to build, how to structure it, and how to verify it's correct. That's the engineer I'm training myself to be.
+Right now I'm:
+• Building KardinoApm CMMS
+• Sharpening my skills in ASP.NET Core, Docker, GitHub and GitLab Actions, testing strategies
+• Sharing what I learn (and what breaks) along the way
+Core skills: C# · ASP.NET Core · Docker · CI/CD · Manual and Automatic Testing
+I'm always happy to connect with engineers who care about quality. Feel free to message me.
 
 ---
 ### Tech Stack & Expertise
@@ -37,13 +40,12 @@ create, and innovate.
 - PHP (Laravel)  
 - C# (.NET)  
 - REST APIs  
-- Clean Architecture  
-
-#### **Security & Networking**
-- OWASP Top 10  
-- CEH, PWK  
-- CCNA, CCNP, MCSE  
-- Active Bug Hunting  
+- Clean Architecture
+- DDD
+- CQRS
+- Sql Server
+- CICD
+- n8n
 
 #### **Frontend**
 - React  
