@@ -4,12 +4,7 @@
   <strong>Backend Developer (C# / .NET) • Quality-Driven Engineering: Testing & CI/CD • Automation n8n</strong>
 </p> -->
 <p align="center">
-  <img src="./assets/gif-33.mp4" width="100%" alt="Hadi Mohammadi - Animated Banner" />
-</p>
-
-
-<p align="center">
-  <img src="./assets/gif-33.mp4" width="100%" heigth="100%" alt="icon" />
+  <img src="./assets/gif-33.mp4"  alt="Hadi Mohammadi - Animated Banner" />
 </p>
 
 ### About Me ...
