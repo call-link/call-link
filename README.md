@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/Gemini_Generated_Image_4v92c24v92c24v92.jpeg" width="100%" heigth="100%" alt="icon" />
+  <img src="./assets/gif-33.mp4" width="100%" heigth="100%" alt="icon" />
 </p>
 
 ### About Me ...
