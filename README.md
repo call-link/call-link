@@ -1,10 +1,10 @@
 <h1 align="center"> Hadi Mohammadi </h1>
 
-<!-- <p align="center">
-  <strong>Backend Developer (C# / .NET) • Quality-Driven Engineering: Testing & CI/CD • Automation n8n</strong>
-</p> -->
 <p align="center">
-  <img src="./assets/gif-33.mp4"  alt="Hadi Mohammadi - Animated Banner" />
+  <strong>Backend Developer (C# / .NET) • Quality-Driven Engineering: Testing & CI/CD • Automation n8n</strong>
+</p> 
+<p align="center">
+  <img src="./assets/Gemini_Generated_Image_4v92c24v92c24v92.jpeg" with="100%"  alt="Hadi Mohammadi - Animated Banner" />
 </p>
 
 ### About Me ...
